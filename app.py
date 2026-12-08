@@ -81,41 +81,42 @@ if weather_data:
             is_day=int(is_day)
         )
 
+
 # ---------------- DEFINE PAGES ----------------
 
 home = st.Page(
-    "pages/home.py",
+    "home.py",
     title="Home",
     icon="🏠",
     default=True
 )
 
 search = st.Page(
-    "pages/search.py",
+    "search.py",
     title="Search",
     icon="🔍"
 )
 
 current = st.Page(
-    "pages/current_weather.py",
+    "current_weather.py",
     title="Current Weather",
     icon="🌤️"
 )
 
 forecast = st.Page(
-    "pages/forecast.py",
+    "forecast.py",
     title="Forecast",
     icon="📅"
 )
 
 analytics = st.Page(
-    "pages/analytics.py",
+    "analytics.py",
     title="Analytics",
     icon="📊"
 )
 
 weather_map = st.Page(
-    "pages/weather_map.py",
+    "weather_map.py",
     title="Map",
     icon="🗺️"
 )
