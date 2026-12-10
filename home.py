@@ -178,7 +178,7 @@ if results:
         use_container_width=True,
         key="home_explore_button"
     ):
-        st.switch_page("pages/current_weather.py")
+        st.switch_page("current_weather.py")
 
 
 # ---------------- WEATHER FEATURES ----------------
