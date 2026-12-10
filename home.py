@@ -1,7 +1,5 @@
-
 import streamlit as st
 from weather_api import search_city, get_weather_by_coordinates
-
 
 
 # ---------------- WEATHER DATA ----------------
@@ -71,21 +69,21 @@ tag1, tag2, tag3 = st.columns(3)
 with tag1:
     if st.button("☀️ Live Weather", use_container_width=True):
         if st.session_state.get("selected_place"):
-            st.switch_page("pages/current_weather.py")
+            st.switch_page("current_weather.py")
         else:
             st.warning("Please search and select a city first.")
 
 with tag2:
     if st.button("🌧️ Rainfall Insights", use_container_width=True):
         if st.session_state.get("selected_place"):
-            st.switch_page("pages/analytics.py")
+            st.switch_page("analytics.py")
         else:
             st.warning("Please search and select a city first.")
 
 with tag3:
     if st.button("📊 Smart Analytics", use_container_width=True):
         if st.session_state.get("selected_place"):
-            st.switch_page("pages/analytics.py")
+            st.switch_page("analytics.py")
         else:
             st.warning("Please search and select a city first.")
 
@@ -197,10 +195,13 @@ with col1:
     </div>
     """)
 
-    if st.button("View Current Weather →", key="home_current",
-                 use_container_width=True):
+    if st.button(
+        "View Current Weather →",
+        key="home_current",
+        use_container_width=True
+    ):
         if st.session_state.get("selected_place"):
-            st.switch_page("pages/current_weather.py")
+            st.switch_page("current_weather.py")
         else:
             st.warning("Please search and select a city first.")
 
@@ -213,10 +214,13 @@ with col2:
     </div>
     """)
 
-    if st.button("View Forecast →", key="home_forecast",
-                 use_container_width=True):
+    if st.button(
+        "View Forecast →",
+        key="home_forecast",
+        use_container_width=True
+    ):
         if st.session_state.get("selected_place"):
-            st.switch_page("pages/forecast.py")
+            st.switch_page("forecast.py")
         else:
             st.warning("Please search and select a city first.")
 
@@ -229,10 +233,13 @@ with col3:
     </div>
     """)
 
-    if st.button("View Analytics →", key="home_analytics",
-                 use_container_width=True):
+    if st.button(
+        "View Analytics →",
+        key="home_analytics",
+        use_container_width=True
+    ):
         if st.session_state.get("selected_place"):
-            st.switch_page("pages/analytics.py")
+            st.switch_page("analytics.py")
         else:
             st.warning("Please search and select a city first.")
 
@@ -244,4 +251,3 @@ st.html("""
     REAL-TIME WEATHER ANALYTICS · INDIA
 </div>
 """)
-
